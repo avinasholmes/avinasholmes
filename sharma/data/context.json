@@ -2,8 +2,8 @@
   "schema_version": 1,
   "observed_at": "2026-12-17T06:41:59.480610+00:00",
   "news_observed_at": "2026-12-17T06:41:59.480610+00:00",
-  "checked_at": "2026-12-17T06:41:59.480610+00:00",
-  "retained_after_error": false,
+  "checked_at": "2026-12-17T13:50:47.402174+00:00",
+  "retained_after_error": true,
   "used_in_score": false,
   "attribution": {
     "label": "The GDELT Project",
@@ -11,18 +11,15 @@
   },
   "statuses": {
     "news": {
-      "status": "connected",
-      "provider": "GDELT GKG",
-      "observed_at": "2026-12-17T06:41:59.257663+00:00",
-      "batch": "20261217064500",
-      "scope": "latest 15-minute batch; entity matching is incomplete",
-      "matched_symbols": 23,
-      "matched_article_stock_pairs": 77
+      "status": "unavailable",
+      "http_status": 404,
+      "observed_at": "2026-12-17T13:50:47.367484+00:00",
+      "reason": "Access refused or rate limited; no sentiment inferred"
     },
     "social": {
       "status": "unavailable",
       "http_status": 403,
-      "observed_at": "2026-12-17T06:41:59.480503+00:00",
+      "observed_at": "2026-12-17T13:50:47.402067+00:00",
       "reason": "Access refused or rate limited; no sentiment inferred"
     }
   },
