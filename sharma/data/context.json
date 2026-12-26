@@ -2,7 +2,7 @@
   "schema_version": 1,
   "observed_at": "2026-12-25T08:53:02.094137+00:00",
   "news_observed_at": "2026-12-25T08:53:02.094137+00:00",
-  "checked_at": "2026-12-25T21:30:54.493900+00:00",
+  "checked_at": "2026-12-26T01:37:48.695145+00:00",
   "retained_after_error": true,
   "used_in_score": false,
   "attribution": {
@@ -13,13 +13,13 @@
     "news": {
       "status": "unavailable",
       "http_status": 404,
-      "observed_at": "2026-12-25T21:30:54.487147+00:00",
+      "observed_at": "2026-12-26T01:37:48.619345+00:00",
       "reason": "Access refused or rate limited; no sentiment inferred"
     },
     "social": {
       "status": "unavailable",
       "http_status": 403,
-      "observed_at": "2026-12-25T21:30:54.493827+00:00",
+      "observed_at": "2026-12-26T01:37:48.695009+00:00",
       "reason": "Access refused or rate limited; no sentiment inferred"
     }
   },
